@@ -42,17 +42,17 @@ jobs:
             label: linux-aarch64
 
           - host: windows
-            os: windows-latest
+            os: blacksmith-2vcpu-windows-2025
             target: x86_64-pc-windows-msvc
             label: windows-x86_64
 
           - host: macos
-            os: macos-latest
+            os: blacksmith-6vcpu-macos-latest
             target: x86_64-apple-darwin
             label: macos-x86_64
 
           - host: macos
-            os: macos-latest
+            os: blacksmith-6vcpu-macos-latest
             target: aarch64-apple-darwin
             label: macos-aarch64
 
